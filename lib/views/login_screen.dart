@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:multi_vendor_buy/utils/app_colors.dart';
+import 'package:multi_vendor_buy/views/sing_up_screen.dart';
 import 'package:multi_vendor_buy/widgets/custom_button.dart';
 import 'package:multi_vendor_buy/widgets/custom_text_button.dart';
 import 'package:multi_vendor_buy/widgets/custom_text_field.dart';
@@ -88,7 +89,10 @@ class _LoginScreenState extends State<LoginScreen> {
                     textColor: const Color(0xFF078CF5),
                     fontSize: 11,
                     onPressed: () {
-                      // Navigate to Signup Screen
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => SignUpScreen()),
+                      );
                     },
                   ),
                 ],
